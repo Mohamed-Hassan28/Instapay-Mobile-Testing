@@ -1,0 +1,279 @@
+﻿Summary,Issue key,Issue id,Issue Type,Status,Project key,Project name,Project type,Project lead,Project lead id,Project description,Priority,Resolution,Assignee,Assignee Id,Reporter,Reporter Id,Creator,Creator Id,Created,Updated,Last Viewed,Resolved,Due date,Votes,Labels,Description,Environment,Watchers,Watchers Id,Original estimate,Remaining Estimate,Time Spent,Work Ratio,Σ Original Estimate,Σ Remaining Estimate,Σ Time Spent,Security Level,Inward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Custom field (Action Result),Custom field (Actual result),Custom field (Actual result),Custom field (Actual result),Custom field (Development),Custom field (Expected Result),Custom field (Expected Result),Custom field (Expected Result),Custom field (Expected Result),Custom field (Issue color),Custom field (Preconditions),Custom field (Preconditions),Custom field (Preconditions),Custom field (Preconditions),Custom field (Preconditions),Custom field (Rank),Custom field (Severity),Custom field (Severity),Custom field (Severity),Custom field (Severity),Sprint,Custom field (Start date),Custom field (Steps),Custom field (Steps),Custom field (Steps),Custom field (Steps),Custom field (Story point estimate),Custom field (Suite Type),Custom field (Suite Type),Custom field (Suite Type),Custom field (Team),Custom field (Test data),Custom field (Test data),Custom field (Test data),Custom field (Vulnerability),Custom field (Vulnerability),Parent,Parent key,Parent summary,Status category,Status category changed
+"Interruptions, Compatibility and End-to-End UAT",IMT-6,10818,Epic,To Do,IMT,instapay mobile testing,software,Kareem gomaa,712020:8d589632-9285-4ed8-9aa9-fb48f16d0e82,,High,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Kareem gomaa,712020:8d589632-9285-4ed8-9aa9-fb48f16d0e82,Kareem gomaa,712020:8d589632-9285-4ed8-9aa9-fb48f16d0e82,08/Dec/26 10:50 AM,08/Dec/26 11:01 AM,08/Dec/26 1:18 PM,,,0,SRS-4,"Day 3 brief and SRS section 4. Covers call/SMS/network interruptions during a transfer, 3-second performance, Android 8+ and iOS 13+ compatibility, usability, smoke runs and the end-to-end UAT flows.",,Kareem gomaa,712020:8d589632-9285-4ed8-9aa9-fb48f16d0e82,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,,,,,,0|i0030q:,,,,,IMT Sprint 1,,,,,,,,,,,,,,,,,,,Done,08/Dec/26 3:02 PM
+"Manage profile, linked accounts and transaction limits",IMT-10,10822,Story,To Do,IMT,instapay mobile testing,software,Kareem gomaa,712020:8d589632-9285-4ed8-9aa9-fb48f16d0e82,,Medium,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Kareem gomaa,712020:8d589632-9285-4ed8-9aa9-fb48f16d0e82,Kareem gomaa,712020:8d589632-9285-4ed8-9aa9-fb48f16d0e82,08/Dec/26 10:50 AM,08/Dec/26 3:31 PM,08/Dec/26 2:54 PM,,,0,SRS-3.9,"As a registered user, I want to update my details, link bank accounts, cards and wallets and set my limits, so that I control my account and my funding sources.
+
+Acceptance Criteria:
+* Personal details can be updated, with OTP for mobile or email changes
+* A bank account, card or wallet can be linked and removed (G7)
+* Limits within the bank policy are saved and applied; limits above it are rejected (G2)
+* Account deactivation or deletion asks for confirmation (disposable account only, G15)",,Kareem gomaa,712020:8d589632-9285-4ed8-9aa9-fb48f16d0e82,,,,,,,,,,IMT-101,IMT-105,IMT-110,IMT-115,IMT-117,IMT-118,IMT-119,IMT-121,IMT-122,IMT-123,IMT-125,IMT-126,IMT-127,IMT-129,,,,,{},,,,,,,,,,,0|i0031s:,,,,,IMT Sprint 1,,,,,,5.0,,,,,,,,,,10814,IMT-2,"Dashboard, Notifications and Settings",Done,08/Dec/26 3:02 PM
+Test interruptions during a transfer,IMT-17,10829,Story,To Do,IMT,instapay mobile testing,software,Kareem gomaa,712020:8d589632-9285-4ed8-9aa9-fb48f16d0e82,,High,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Kareem gomaa,712020:8d589632-9285-4ed8-9aa9-fb48f16d0e82,Kareem gomaa,712020:8d589632-9285-4ed8-9aa9-fb48f16d0e82,08/Dec/26 10:50 AM,08/Dec/26 3:45 PM,08/Dec/26 1:49 PM,,,0,X2,"As a sender, I want the transfer to stay safe when a call, SMS, background switch or network loss happens, so that I never lose or duplicate money.
+
+Acceptance Criteria:
+
+* An incoming call and an SMS during Confirm do not break the transfer
+* Putting the app in background and losing the network end with a clear and correct status
+* A double tap on Confirm creates one transaction only
+* History, balance and notification always show the same status",,Kareem gomaa,712020:8d589632-9285-4ed8-9aa9-fb48f16d0e82,,,,,,,,,,IMT-36,IMT-37,IMT-42,IMT-43,,,,,,,,,,,,,,,{},,,,,,,,,,,0|i00337:,,,,,IMT Sprint 1,,,,,,5.0,,,,,,,,,,10818,IMT-6,"Interruptions, Compatibility and End-to-End UAT",Done,08/Dec/26 3:02 PM
+Transfer to mobile completes with no interruption,IMT-36,10848,Test Case,Passed,IMT,instapay mobile testing,software,Kareem gomaa,712020:8d589632-9285-4ed8-9aa9-fb48f16d0e82,,High,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,08/Dec/26 12:43 PM,08/Dec/26 3:44 PM,,08/Dec/26 3:44 PM,,0,,Verify that a normal transfer to a mobile number completes successfully with no interruption. This is the baseline for all the interruption test cases.,InstaPay App | Real devices: Android (Samsung Galaxy) and iOS (iPhone) | Wi-Fi or 4G/5G,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,IMT-17,,,,,,,,,,,,,,,,,,,{},"* Transfer succeeds once and a reference number is shown.
+* Sender balance is EGP 4,900 and the receiver is credited EGP 100.
+* One history entry and matching notifications on both sides.",,,,,,"* User is logged in; balance is EGP 5,000.
+* Transaction PIN is 1234.
+* Second phone is available.",,,,0|i00376:,,,,,IMT Sprint 1,,"# Open Send Money > To Mobile Number.
+# Enter 01098765432 and amount 100, then tap Continue.
+# Review the confirmation screen and tap Confirm.
+# Enter PIN 1234.
+# Check the result screen, history, balance, and notifications on sender and receiver.",,,,,Regression,Sanity,UAT,,"* Recipient: 01098765432
+* Amount: EGP 100",,,,,10818,IMT-6,"Interruptions, Compatibility and End-to-End UAT",Done,08/Dec/26 3:44 PM
+Incoming call during PIN entry,IMT-37,10849,Test Case,Passed,IMT,instapay mobile testing,software,Kareem gomaa,712020:8d589632-9285-4ed8-9aa9-fb48f16d0e82,,High,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,08/Dec/26 12:46 PM,08/Dec/26 3:44 PM,,08/Dec/26 3:44 PM,,0,,Verify that PIN entry stays safe when a phone call arrives while the user is typing the PIN.,InstaPay App | Real devices: Android (Samsung Galaxy) and iOS (iPhone) | Wi-Fi or 4G/5G | Second phone for the call,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,IMT-17,,,,,,,,,,,,,,,,,,,{},"* PIN field is cleared or stays masked and the transfer is not auto-submitted.
+* The interruption does not count as a wrong PIN attempt.
+* Transfer completes exactly once after the correct PIN.",,,,,,"* User is logged in; balance is EGP 5,000.
+* Transaction PIN is 1234.
+* Second phone is available.",,,,0|i0037k:,,,,,IMT Sprint 1,,"# Start a transfer and reach the PIN screen.
+# Enter the first 2 digits of the PIN.
+# Call the test device from the second phone, answer, and end the call after 10 seconds.
+# Return to InstaPay and observe the PIN field.
+# Enter the correct PIN 1234.",,,,,Regression,Sanity,UAT,,"* Recipient: 01098765432
+* Amount: EGP 100",,,,,10818,IMT-6,"Interruptions, Compatibility and End-to-End UAT",Done,08/Dec/26 3:44 PM
+Incoming call right after tapping Confirm,IMT-42,10854,Test Case,Passed,IMT,instapay mobile testing,software,Kareem gomaa,712020:8d589632-9285-4ed8-9aa9-fb48f16d0e82,,High,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,08/Dec/26 1:09 PM,08/Dec/26 3:44 PM,,08/Dec/26 3:44 PM,,0,,Verify that the transfer completes correctly when a phone call arrives during processing.,InstaPay App | Real devices: Android (Samsung Galaxy) and iOS (iPhone) | Wi-Fi or 4G/5G | Second phone for the call,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,IMT-17,,,,,,,,,,,,,,,,,,,{},"{noformat}{noformat}
+
+* Transfer completes exactly once; sender is debited once.
+* Success or the correct status is shown on return.
+* No crash, freeze, or duplicate transaction.",,,,,,"* User is logged in; balance is EGP 5,000.
+* Transaction PIN is 1234.
+* Second phone is available.",,,,0|i0038o:,,,,,IMT Sprint 1,,"# Start a transfer and reach the PIN screen.
+# Enter PIN 1234 and tap Confirm.
+# Immediately call the device from the second phone.
+# Answer, talk for 10 seconds, then end the call.
+# Return to InstaPay and check the result, history, and balance.",,,,,Regression,Sanity,UAT,,"* Recipient: 01098765432
+* Amount: EGP 100",,,,,10818,IMT-6,"Interruptions, Compatibility and End-to-End UAT",Done,08/Dec/26 3:44 PM
+Incoming SMS right after tapping Confirm,IMT-43,10855,Test Case,Passed,IMT,instapay mobile testing,software,Kareem gomaa,712020:8d589632-9285-4ed8-9aa9-fb48f16d0e82,,High,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,08/Dec/26 1:14 PM,08/Dec/26 3:44 PM,,08/Dec/26 3:44 PM,,0,,Verify that an incoming SMS during processing does not affect the transfer.,InstaPay App | Real devices: Android (Samsung Galaxy) and iOS (iPhone) | Wi-Fi or 4G/5G | Second phone for the SMS,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,IMT-17,,,,,,,,,,,,,,,,,,,{},"* Transfer completes exactly once and the result screen is displayed.
+* The SMS banner does not affect processing.
+* Balance and history are consistent.",,,,,,"* User is logged in; balance is EGP 5,000.
+* Transaction PIN is 1234.
+* Second phone is available.",,,,0|i0038z:,,,,,IMT Sprint 1,,"# Start a transfer and reach the PIN screen.
+# Enter PIN 1234 and tap Confirm.
+# Immediately send an SMS to the test device.
+# Observe the app until the result screen appears.
+# Check history and balance.",,,,,Regression,Sanity,UAT,,"* Recipient: 01098765432
+* Amount: EGP 100",,,,,10818,IMT-6,"Interruptions, Compatibility and End-to-End UAT",Done,08/Dec/26 3:44 PM
+Verify that the user can successfully update personal profile information,IMT-101,10913,Test Case,Passed,IMT,instapay mobile testing,software,Kareem gomaa,712020:8d589632-9285-4ed8-9aa9-fb48f16d0e82,,High,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,08/Dec/26 2:52 PM,08/Dec/26 3:44 PM,,08/Dec/26 3:44 PM,,0,,"* Verify that the user can edit and save personal profile details, including name and email address.",Android & iOS – UAT,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,IMT-10,,,,,,,,,,,,,,,,,,,{},"* Profile information should be updated successfully.
+* Updated details should be displayed correctly.
+* Changes should persist after reopening the profile.",,,,,,"
+
+## User has an active InstaPay account.
+## User is successfully logged in.",,,,0|i003lw:,,,,,IMT Sprint 1,,"# Open InstaPay application.
+# Navigate to Profile Settings.
+# Select Edit Profile.
+# Update the user's name.
+# Enter a valid email address.
+# Click Save.
+# Reopen the profile.",,,,,Smoke,UAT,,,"
+
+** Name: Mohamed Hassan
+** Email: [mohamed01@gmail.co|mailto:mohamed.test01@gmail.com]m",,,,,,,,Done,08/Dec/26 3:44 PM
+Verify that the user can update the email address using a valid email forma,IMT-105,10917,Test Case,Passed,IMT,instapay mobile testing,software,Kareem gomaa,712020:8d589632-9285-4ed8-9aa9-fb48f16d0e82,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,08/Dec/26 2:54 PM,08/Dec/26 3:44 PM,,08/Dec/26 3:44 PM,,0,,* Verify that the application accepts and saves a valid email address.,Android & iOS – UAT,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,IMT-10,,,,,,,,,,,,,,,,,,,{},"
+
+** New email address should be saved successfully.
+** Updated email should be displayed correctly.",,,,,,"# User is logged in.
+# Existing email address is available.",,,,0|i003mo:,,,,,IMT Sprint 1,,"# Navigate to Profile Settings.
+# Select Edit Email.
+# Enter the new valid email address.
+# Click Save.
+# Reopen Profile Settings.",,,,,Regression,Sanity,,,"
+
+** Name: Mohamed Hassan
+** Email: [mohamed02@gmail.com|mailto:mohamed.test01@gmail.com]",,,,,10814,IMT-2,"Dashboard, Notifications and Settings",Done,08/Dec/26 3:44 PM
+Verify that the user can update the registered mobile number successfully,IMT-110,10922,Test Case,Passed,IMT,instapay mobile testing,software,Kareem gomaa,712020:8d589632-9285-4ed8-9aa9-fb48f16d0e82,,High,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,08/Dec/26 2:59 PM,08/Dec/26 3:44 PM,,08/Dec/26 3:44 PM,,0,,* Verify that the application allows the user to change their mobile number after completing the required verification.,Android & iOS – UAT,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,IMT-10,,,,,,,,,,,,,,,,,,,{},"
+
+** Mobile number should be updated successfully after verification.
+** New mobile number should appear in the profile.",,,,,,"
+
+# User is logged in.
+# New mobile number is valid and available.
+# OTP service is working.",,,,0|i003nn:,,,,,IMT Sprint 1,,"# Navigate to Profile Settings.
+# Select Edit Mobile Number.
+# Enter the new mobile number.
+# Request OTP.
+# Enter the correct OTP.
+# Confirm the update.",,,,,Regression,UAT,,,"
+
+** New mobile number: 01012345678
+** OTP: Valid UAT OTP",,,,,10814,IMT-2,"Dashboard, Notifications and Settings",Done,08/Dec/26 3:44 PM
+Verify that the system rejects an email address with an invalid format,IMT-115,10927,Test Case,Passed,IMT,instapay mobile testing,software,Kareem gomaa,712020:8d589632-9285-4ed8-9aa9-fb48f16d0e82,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,08/Dec/26 3:03 PM,08/Dec/26 3:44 PM,,08/Dec/26 3:44 PM,,0,,Verify that invalid email formats cannot be saved in the user's profile,Android & iOS – UAT,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,IMT-10,,,,,,,,,,,,,,,,,,,{},"
+
+** System should reject the invalid email format.
+** Appropriate validation message should appear.
+** Existing email should remain unchanged.",,,,,,"
+
+# User is logged in.
+# Profile settings are accessible.",,,,0|i003ow:,,,,,IMT Sprint 1,,"
+
+# Navigate to Profile Settings.
+# Select Edit Email.
+# Enter {{mohamedgmail.com}}.
+# Click Save.",,,,,Regression,,,,{{mohamedgmail.com}},,,,,10814,IMT-2,"Dashboard, Notifications and Settings",Done,08/Dec/26 3:44 PM
+Verify that the system rejects an invalid mobile number,IMT-117,10929,Test Case,Passed,IMT,instapay mobile testing,software,Kareem gomaa,712020:8d589632-9285-4ed8-9aa9-fb48f16d0e82,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,08/Dec/26 3:06 PM,08/Dec/26 3:44 PM,,08/Dec/26 3:44 PM,,0,,Verify that the application validates mobile number format before saving changes,Android & iOS – UAT,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,IMT-10,,,,,,,,,,,,,,,,,,,{},"* System should reject the invalid mobile number.
+* Validation message should be displayed.
+* Existing mobile number should remain unchanged.",,,,,,"# User is logged in.
+# Profile settings are accessible.",,,,0|i003pc:,,,,,IMT Sprint 1,,"
+
+## Navigate to Profile Settings.
+## Select Edit Mobile Number.
+## Enter {{12345}}.
+## Click Save.",,,,,Regression,,,,12325,,,,,10814,IMT-2,"Dashboard, Notifications and Settings",Done,08/Dec/26 3:44 PM
+Verify that the system prevents saving profile information when mandatory fields are empty,IMT-118,10930,Test Case,Passed,IMT,instapay mobile testing,software,Kareem gomaa,712020:8d589632-9285-4ed8-9aa9-fb48f16d0e82,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,08/Dec/26 3:08 PM,08/Dec/26 3:44 PM,,08/Dec/26 3:44 PM,,0,,Verify that required profile fields cannot be submitted without values,Android & iOS – UAT,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,IMT-10,,,,,,,,,,,,,,,,,,,{},"
+
+** System should prevent saving the profile.
+** Required-field validation message should appear.
+** Existing profile data should remain unchanged.",,,,,,"
+
+## User is logged in.
+## Edit Profile page is accessible.",,,,0|i003pn:,,,,,IMT Sprint 1,,"
+
+## Navigate to Edit Profile.
+## Clear the mandatory Name field.
+## Click Save.",,,,,Regression,,,,Name: Empty,,,,,10814,IMT-2,"Dashboard, Notifications and Settings",Done,08/Dec/26 3:44 PM
+Verify that unsaved profile changes are discarded when navigating back using mobile navigation controls.,IMT-119,10931,Test Case,Passed,IMT,instapay mobile testing,software,Kareem gomaa,712020:8d589632-9285-4ed8-9aa9-fb48f16d0e82,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,08/Dec/26 3:13 PM,08/Dec/26 3:45 PM,08/Dec/26 3:45 PM,08/Dec/26 3:45 PM,,0,,Verify that the mobile application handles unsaved profile changes correctly when the user navigates back using Android Back button or iOS navigation gestures,Android & iOS – UAT,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,IMT-10,,,,,,,,,,,,,,,,,,,{},"* Application should handle mobile navigation correctly.
+* Unsaved changes should be discarded or a confirmation prompt should appear.
+* Original profile information should remain unchanged.
+* Application should not crash or freeze.",,,,,,"# User is logged in.
+# Profile information is available.
+# Application is installed on the mobile device.",,,,0|i003pq:,,,,,IMT Sprint 1,,"
+
+## Launch InstaPay.
+## Navigate to Profile Settings.
+## Select Edit Profile.
+## Modify the Name field.
+## Use the Android Back button or iOS back gesture without saving.
+## Reopen Profile Settings.
+## Verify the displayed profile information.",,,,,Regression,UAT,,,"* Existing Name: Mohamed Hassan
+* Modified Name: Mohamed mohamed",,,,,10814,IMT-2,"Dashboard, Notifications and Settings",Done,08/Dec/26 3:45 PM
+Verify that the Profile Settings screen UI is displayed correctly on different mobile screen,IMT-121,10933,Test Case,Passed,IMT,instapay mobile testing,software,Kareem gomaa,712020:8d589632-9285-4ed8-9aa9-fb48f16d0e82,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,08/Dec/26 3:15 PM,08/Dec/26 3:44 PM,,08/Dec/26 3:44 PM,,0,,* Verify that all profile elements are properly displayed and accessible without overlapping or clipping on different Android and iOS screen resolutions.,Android & iOS – UAT,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,IMT-10,,,,,,,,,,,,,,,,,,,{},"
+
+** All UI elements should be displayed correctly.
+** No text or buttons should overlap.
+** All interactive elements should be accessible.
+** Screen layout should adapt to supported device sizes.",,,,,,"
+
+## User is logged in.
+## Profile Settings are accessible.
+## Devices with different screen sizes are available.",,,,0|i003q2:,,,,,IMT Sprint 1,,"
+
+## Launch InstaPay.
+## Navigate to Profile Settings.
+## Inspect profile fields, buttons, icons, and navigation elements.
+## Scroll through the screen.
+## Repeat on devices with different screen sizes.
+## Verify the layout in supported orientations.",,,,,Regression,UAT,,,"
+
+** Different screen resolutions.
+** Portrait and Landscape orientation (where supported).",,,,,10814,IMT-2,"Dashboard, Notifications and Settings",Done,08/Dec/26 3:44 PM
+ Verify that the mobile keyboard does not hide profile input fields or action buttons during profile editing.,IMT-122,10934,Test Case,Passed,IMT,instapay mobile testing,software,Kareem gomaa,712020:8d589632-9285-4ed8-9aa9-fb48f16d0e82,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,08/Dec/26 3:17 PM,08/Dec/26 3:44 PM,,08/Dec/26 3:44 PM,,0,,* Verify proper keyboard behavior when the user edits personal information on a mobile device.,Android & iOS – UAT,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,IMT-10,,,,,,,,,,,,,,,,,,,{},"
+
+** Correct keyboard should appear for each input field.
+** Active input field should remain visible.
+** Keyboard should not permanently cover important buttons.
+** User should be able to complete editing without UI issues.",,,,,,"
+
+## User is logged in.
+## Profile Settings are accessible.",,,,0|i003qb:,,,,,IMT Sprint 1,,"#* Launch InstaPay.
+#* Navigate to Edit Profile.
+#* Tap the Name field.
+#* Verify that the keyboard appears.
+#* Enter new profile information.
+#* Tap the Email field.
+#* Verify that the keyboard does not hide the active field.
+#* Hide the keyboard.
+#* Verify that Save and Cancel buttons are accessible.",,,,,Regression,Sanity,,,"
+
+** Name: Mohamed Hassan
+** Email: [mohamed.@gmail.com|mailto:mohamed.test@gmail.com]",,,,,10814,IMT-2,"Dashboard, Notifications and Settings",Done,08/Dec/26 3:44 PM
+Verify that updated profile information persists after restarting the mobile application,IMT-123,10935,Test Case,Passed,IMT,instapay mobile testing,software,Kareem gomaa,712020:8d589632-9285-4ed8-9aa9-fb48f16d0e82,,High,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,08/Dec/26 3:20 PM,08/Dec/26 3:44 PM,,08/Dec/26 3:44 PM,,0,,Verify that saved profile information remains available after closing and reopening InstaPay,Android & iOS – UAT,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,IMT-10,,,,,,,,,,,,,,,,,,,{},"
+
+** Application should launch successfully.
+** Updated profile information should persist.
+** Old profile information should not reappear.",,,,,,"
+
+## User is logged in.
+## Profile information has been successfully updated.",,,,0|i003qc:,,,,,IMT Sprint 1,,"
+
+#* Launch InstaPay.
+#* Update profile information.
+#* Save the changes.
+#* Close the application completely.
+#* Relaunch InstaPay.
+#* Navigate to Profile Settings.
+#* Verify the saved information.",,,,,Regression,UAT,,,"
+
+** Name: Mohamed omar
+** Email: [mohamed.omar@gmail.com|mailto:mohamed.test@gmail.com]",,,,,10814,IMT-2,"Dashboard, Notifications and Settings",Done,08/Dec/26 3:44 PM
+Verify that profile editing works correctly when switching between Wi-Fi and mobile data,IMT-125,10937,Test Case,Passed,IMT,instapay mobile testing,software,Kareem gomaa,712020:8d589632-9285-4ed8-9aa9-fb48f16d0e82,,High,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,08/Dec/26 3:23 PM,08/Dec/26 3:44 PM,,08/Dec/26 3:44 PM,,0,,* Verify that changing the mobile network during profile editing does not cause application instability or incorrect data updates.,Android & iOS – UAT,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,IMT-10,,,,,,,,,,,,,,,,,,,{},"
+
+** Application should handle network switching correctly.
+** No duplicate update request should be generated.
+** Profile should be updated successfully or an appropriate network error should be displayed.
+** Application should remain stable.",,,,,,"# User is logged in.
+# Internet connectivity is available.
+# Edit Profile screen is accessible.",,,,0|i003qr:,,,,,IMT Sprint 1,,"
+
+#* Launch InstaPay.
+#* Navigate to Edit Profile.
+#* Modify the Name field.
+#* Switch from Wi-Fi to Mobile Data.
+#* Complete the remaining profile changes.
+#* Click Save.
+#* Verify the update result.",,,,,Regression,UAT,,,"
+
+** Valid updated Name and Email.
+** Wi-Fi connection.
+** Mobile Data connection.",,,,,10814,IMT-2,"Dashboard, Notifications and Settings",Done,08/Dec/26 3:44 PM
+Verify that the user can successfully link a bank account through the mobile application,IMT-126,10938,Test Case,Passed,IMT,instapay mobile testing,software,Kareem gomaa,712020:8d589632-9285-4ed8-9aa9-fb48f16d0e82,,High,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,08/Dec/26 3:27 PM,08/Dec/26 3:44 PM,,08/Dec/26 3:44 PM,,0,,Verify the bank account linking flow and its UI behavior on Android and iOS devices,Android & iOS – UAT,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,IMT-10,,,,,,,,,,,,,,,,,,,{},"
+
+** Bank account should be linked successfully.
+** Account should appear in the linked accounts list.
+** Application should display the updated list without requiring a restart.
+** No UI freezing or unexpected navigation should occur.",,,,,,"
+
+## User is logged in.
+## Valid bank account is available.
+## Bank integration service is operational.",,,,0|i003qy:,,,,,IMT Sprint 1,,"# Launch InstaPay.
+# Navigate to Linked Accounts.
+# Tap Add Bank Account.
+# Enter valid bank account details.
+# Complete the required verification.
+# Confirm linking.
+# Navigate back to Linked Accounts.",,,,,Smoke,UAT,,,"
+
+** Valid UAT bank account.
+** Valid verification details.",,,,,10814,IMT-2,"Dashboard, Notifications and Settings",Done,08/Dec/26 3:44 PM
+Verify Bank Account Details After App Background and Foreground,IMT-127,10939,Test Case,Passed,IMT,instapay mobile testing,software,Kareem gomaa,712020:8d589632-9285-4ed8-9aa9-fb48f16d0e82,,High,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,08/Dec/26 3:28 PM,08/Dec/26 3:44 PM,,08/Dec/26 3:44 PM,,0,,* Verify that the mobile application preserves or correctly reloads linked account information after lifecycle transitions.,Android & iOS – UAT,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,IMT-10,,,,,,,,,,,,,,,,,,,{},"
+
+** Application should resume correctly.
+** Linked account information should remain accurate.
+** Sensitive account details should remain protected.
+** Application should not crash or display corrupted information.",,,,,,"# User is logged in.
+# At least one bank account is linked.",,,,0|i003rc:,,,,,IMT Sprint 1,,"# Launch InstaPay.
+# Navigate to Linked Accounts.
+# Verify the displayed bank account.
+# Send the application to the background.
+# Open another mobile application.
+# Return to InstaPay.
+# Verify the linked account details.",,,,,Regression,UAT,,,Existing linked UAT bank account,,,,,10814,IMT-2,"Dashboard, Notifications and Settings",Done,08/Dec/26 3:44 PM
+Verify that the user can successfully unlink a bank account using the mobile application,IMT-129,10941,Test Case,Passed,IMT,instapay mobile testing,software,Kareem gomaa,712020:8d589632-9285-4ed8-9aa9-fb48f16d0e82,,High,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,08/Dec/26 3:31 PM,08/Dec/26 3:44 PM,,08/Dec/26 3:44 PM,,0,,"* Verify the account removal flow, confirmation dialog, and updated linked accounts list on mobile devices.",Android & iOS – UAT,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,IMT-10,,,,,,,,,,,,,,,,,,,{},"
+
+** Confirmation dialog should be displayed correctly.
+** Selected account should be removed successfully.
+** Updated account list should be displayed.
+** Other linked accounts should remain unchanged.",,,,,,"
+
+## User is logged in.
+## At least one bank account is linked.",,,,0|i003rv:,,,,,IMT Sprint 1,,"
+
+## Launch InstaPay.
+## Navigate to Linked Accounts.
+## Select an existing bank account.
+## Tap Remove or Unlink.
+## Verify the confirmation dialog.
+## Confirm the removal.
+## Reopen Linked Accounts.",,,,,Regression,UAT,,,Existing linked UAT bank account,,,,,10814,IMT-2,"Dashboard, Notifications and Settings",Done,08/Dec/26 3:44 PM
